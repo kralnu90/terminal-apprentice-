@@ -1,6 +1,6 @@
 // Terminal Apprentice service worker: lets the game install and play offline.
 // Bump CACHE with every release (it carries the version) so updates land.
-const CACHE = "ta-1.0.0";
+const CACHE = "ta-1.1.0";
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/favicon.png"];
 
 self.addEventListener("install", e => {
