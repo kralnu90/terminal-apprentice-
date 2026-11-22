@@ -3,8 +3,8 @@
 Kralnu Games tutorial game that teaches beginners Claude Code. Started 22 Nov 2026.
 
 ## Where it lives
-- Built in `terminal-apprentice/` inside the grand-compendium repo, because that session could only reach that repo. The Kralnu Standard says one repo per game, so move this folder into its own repo (e.g. `kralnu90/terminal-apprentice`) and turn on GitHub Pages. Every path is relative, so it works from any folder.
-- Not linked from the hub yet. Add a hub card and news post once it has its own home.
+- Repo: kralnu90/terminal-apprentice- (moved here from a folder in grand-compendium on 22 Nov 2026). GitHub Pages from `main`, root.
+- Not linked from the hub yet. Add a hub card and news post once Pages is live.
 
 ## Current state: v1.0.0
 - Single `index.html` with no build step and no external files (no CDN, fonts or audio files).
