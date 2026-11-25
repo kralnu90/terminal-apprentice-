@@ -2,9 +2,9 @@
 
 *A fun pixel-art tutorial game that teaches Claude Code, from first steps to advanced.*
 
-Lumen the helper-bot walks you through a pretend project (a website for the Paws & Whiskers pet shelter) in a safe, simulated terminal. Four stages (Apprentice, Journeyman, Craftsman and Master), each unlocking after the one before. A lesson map for every stage, stars, streaks, a cheat sheet and a certificate for each stage. A free game from Kralnu Games.
+Lumen the helper-bot walks you through a pretend project (a website for the Paws & Whiskers pet shelter) in a safe, simulated terminal. Four stages (Apprentice, Journeyman, Craftsman and Master), each unlocking after the one before. A lesson map for every stage, stars, streaks, a cheat sheet and a certificate for each stage, plus a free-play 🧪 Sandbox terminal with twelve optional missions. A free game from Kralnu Games.
 
-**Current version: 1.2.0**
+**Current version: 1.3.0**
 
 ## 🎓 Apprentice (beginner)
 1. 🚪 Opening the door: `cd` into a project, start `claude`, `/exit`, `claude -c`
