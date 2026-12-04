@@ -57,3 +57,5 @@ Ideas, design and testing by Kris. Built with Claude, an AI by Anthropic.
 An unofficial, fan-made tutorial: not affiliated with or endorsed by Anthropic.
 
 [kralnugames.com](https://kralnugames.com) · hello@kralnugames.com · [Ko-fi](https://ko-fi.com/kralnu90)
+
+<!-- Claude access test: 2026-12-04 -->
